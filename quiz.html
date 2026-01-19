@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Web Development Quiz</title>
+    <link rel="shortcut icon" href="quiz-04.svg" type="image/x-icon">
+</head>
+
+<body>
+    <header>
+        <h1>Simple Quiz Website</h1>
+    </header>
+    <main>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Question 1</legend>
+                <p><strong>What does HTML stand for?</strong></p>
+                <input type="radio" name="q1" id="html" value="html" required>
+                <label for="html">Hyper Text Markup Language</label><br>
+                <input type="radio" name="q1" id="high" value="high">
+                <label for="high">High Text Machine Language</label><br>
+                <input type="radio" name="q1" id="hyperlinks" value="hyperlinks">
+                <label for="hyperlinks">Hyperlinks and Text Markup Language</label><br>
+                <input type="radio" name="q1" id="home" value="home">
+                <label for="home">Home Tool Markup Language</label>
+            </fieldset><br>
+            <fieldset>
+                <legend>Question 2</legend>
+                <p><strong>Which HTML tag is used to create a hyperlink?</strong></p>
+                <input type="radio" name="q2" id="link" value="link" required>
+                <label for="link">&lt;link&gt;</label><br>
+                <input type="radio" name="q2" id="a" value="a">
+                <label for="a">&lt;a&gt;</label><br>
+                <input type="radio" name="q2" id="href" value="href">
+                <label for="href">&lt;href&gt;</label><br>
+                <input type="radio" name="q2" id="nav" value="nav">
+                <label for="nav">&lt;nav&gt;</label><br>
+            </fieldset><br>
+            <fieldset>
+                <legend>Question 3</legend>
+                <p><strong>Which of the following are semantic HTML elements?</strong></p>
+                <input type="checkbox" name="elements[]" id="header" value="header">
+                <label for="header">&lt;header&gt;</label><br>
+                <input type="checkbox" name="elements[]" id="div" value="div">
+                <label for="div">&lt;div&gt;</label><br>
+                <input type="checkbox" name="elements[]" id="section" value="section">
+                <label for="section">&lt;section&gt;</label><br>
+                <input type="checkbox" name="elements[]" id="footer" value="footer">
+                <label for="footer">&lt;footer&gt;</label>
+            </fieldset><br>
+            <fieldset>
+                <legend>Question 4</legend>
+                <p><strong>Which HTML attribute is used to uniquely identify an element?</strong></p>
+                <input type="text" name="answer" id="attribute" placeholder="Enter attribute name" required>
+            </fieldset><br>
+            <fieldset>
+                <legend>Question 5</legend>
+                <p><strong>Which input type is best suited for entering an email address?</strong></p>
+                <select name="input_type" id="input_type" required>
+                    <option value="text">text</option>
+                    <option value="email">email</option>
+                    <option value="password">password</option>
+                    <option value="number">number</option>
+                </select>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>© 2026 Basic Web Quiz - Athar</p>
+    </footer>
+</body>
+
+</html>
